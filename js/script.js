@@ -127,18 +127,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const resize = () => {
     width = canvas.width = window.innerWidth;
-    height = canvas.height = document.documentElement.scrollHeight;
+    height = canvas.height = window.innerHeight;
   };
 
   const initParticles = () => {
-    const count = Math.min(34, Math.floor((width * height) / 70000));
+    const count = Math.min(34, Math.floor((width * height) / 42000));
     particles = Array.from({ length: count }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      len: Math.random() * 10 + 10,
+      len: Math.random() * 12 + 12,
       speed: Math.random() * 0.22 + 0.05,
       drift: (Math.random() - 0.5) * 0.15,
-      baseAlpha: Math.random() * 0.22 + 0.12,
+      baseAlpha: Math.random() * 0.28 + 0.2,
       phase: Math.random() * Math.PI * 2,
       twinkleSpeed: Math.random() * 0.0012 + 0.0005,
       red: Math.random() < 0.7
@@ -147,8 +147,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const tick = (time) => {
     ctx.clearRect(0, 0, width, height);
-    const viewTop = window.scrollY;
-    const viewBottom = viewTop + window.innerHeight;
     const dx = Math.cos(ANGLE);
     const dy = Math.sin(ANGLE);
 
@@ -159,8 +157,6 @@ document.addEventListener('DOMContentLoaded', () => {
       if (p.x < -20) p.x = width + 20;
       if (p.x > width + 20) p.x = -20;
 
-      if (p.y < viewTop - 60 || p.y > viewBottom + 60) return;
-
       const twinkle = 0.5 + 0.5 * Math.sin(time * p.twinkleSpeed + p.phase);
       const alpha = p.baseAlpha * twinkle;
       const color = p.red ? '226,35,26' : '247,246,244';
@@ -168,13 +164,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const hy = (dy * p.len) / 2;
 
       ctx.save();
-      ctx.shadowColor = `rgba(${color}, ${Math.min(alpha * 1.2, 0.7)})`;
-      ctx.shadowBlur = 3;
+      ctx.shadowColor = `rgba(${color}, ${Math.min(alpha * 1.3, 0.8)})`;
+      ctx.shadowBlur = 4;
       ctx.beginPath();
       ctx.moveTo(p.x - hx, p.y - hy);
       ctx.lineTo(p.x + hx, p.y + hy);
       ctx.strokeStyle = `rgba(${color}, ${alpha})`;
-      ctx.lineWidth = 1.6;
+      ctx.lineWidth = 1.8;
       ctx.lineCap = 'round';
       ctx.stroke();
       ctx.restore();

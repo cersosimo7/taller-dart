@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taller Dart | Especialistas Chrysler · Dodge · Jeep · RAM | CABA</title>
+<meta name="description" content="Taller Dart, especialistas en Chrysler, Dodge, Jeep y RAM en Buenos Aires. Diagnóstico computarizado, mantenimiento y reparación con calidad de concesionaria. Alfredo Bufano 2733, CABA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="assets/dart-logo-black.png" type="image/png">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <img src="assets/dart-logo-white.png" alt="Taller Dart" class="loader-logo">
+</div>
+
+<div class="noise-overlay"></div>
+<canvas id="particles" class="particles-canvas"></canvas>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#inicio" class="header-logo">
+      <img src="assets/dart-logo-white.png" alt="Taller Dart">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#nosotros" class="nav-link">Nosotros</a>
+      <a href="#ubicacion" class="nav-link">Contacto</a>
+    </nav>
+    <a href="https://listado.mercadolibre.com.ar/pagina/tallerdart/" target="_blank" rel="noopener" class="btn btn-primary header-cta">
+      <span>Tienda</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-glow"></div>
+      <div class="hero-stripes">
+        <span class="stripe stripe-1"></span>
+        <span class="stripe stripe-2"></span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-item"><span class="eyebrow-dash"></span>Especialistas en Chrysler · Dodge · Jeep · RAM</p>
+
+      <h1 class="hero-title">
+        <span class="line" data-line="1"><span class="word">PASIÓN</span></span>
+        <span class="line" data-line="2"><span class="word">POR&nbsp;LA</span></span>
+        <span class="line line-accent" data-line="3"><span class="word">MECÁNICA</span></span>
+      </h1>
+
+      <p class="hero-subtitle reveal-item">
+        Mecánica integral para todo tipo de vehículos, con el plus de un conocimiento
+        profundo en marcas americanas. Tecnología, precisión y trato de concesionaria.
+      </p>
+
+      <div class="hero-actions reveal-item">
+        <a href="https://wa.me/5491130832057?text=Hola%20Taller%20Dart%2C%20quisiera%20hacer%20una%20consulta" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+          Consultanos por WhatsApp
+        </a>
+        <a href="#servicios" class="btn btn-outline btn-lg">
+          Ver Servicios
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Descubrí más</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span class="ticker-group">
+        <span>MECÁNICA INTEGRAL</span><span class="dot">•</span>
+        <span>ESPECIALISTAS EN CHRYSLER, DODGE, JEEP Y RAM</span><span class="dot">•</span>
+        <span>DIAGNÓSTICO COMPUTARIZADO</span><span class="dot">•</span>
+        <span>REPUESTOS DE CALIDAD GARANTIZADA</span><span class="dot">•</span>
+        <span>ATENCIÓN PERSONALIZADA</span><span class="dot">•</span>
+        <span>TODAS LAS MARCAS</span><span class="dot">•</span>
+      </span>
+      <span class="ticker-group" aria-hidden="true">
+        <span>MECÁNICA INTEGRAL</span><span class="dot">•</span>
+        <span>ESPECIALISTAS EN CHRYSLER, DODGE, JEEP Y RAM</span><span class="dot">•</span>
+        <span>DIAGNÓSTICO COMPUTARIZADO</span><span class="dot">•</span>
+        <span>REPUESTOS DE CALIDAD GARANTIZADA</span><span class="dot">•</span>
+        <span>ATENCIÓN PERSONALIZADA</span><span class="dot">•</span>
+        <span>TODAS LAS MARCAS</span><span class="dot">•</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow reveal-up">Lo que hacemos</p>
+        <h2 class="section-title reveal-up">Servicio integral<br>para tu vehículo</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4.2 4.2M32.8 32.8 37 37M37 11l-4.2 4.2M15.2 32.8 11 37" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Diagnóstico Computarizado</h3>
+          <p>Escaneo electrónico de última generación para detectar fallas con la misma precisión que una concesionaria oficial.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4a20 20 0 1 0 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M24 4v10M38 14l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Motor y Transmisión</h3>
+          <p>Reparación y puesta a punto de motores nafteros y diésel, cajas automáticas y manuales.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2"/><path d="M24 8v6M24 34v6M8 24h6M34 24h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Frenos y Suspensión</h3>
+          <p>Pastillas, discos, amortiguadores y tren delantero con repuestos de calidad garantizada.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="9" y="14" width="30" height="20" rx="2" stroke="currentColor" stroke-width="2"/><path d="M15 20h6M15 26h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M39 20v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Sistema Eléctrico</h3>
+          <p>Batería, alternador, arranque e instalación eléctrica completa para 4x4 y utilitarios.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 5 27 15 37 12 30.5 20 40 24 30.5 28 37 36 27 33 24 43 21 33 11 36 17.5 28 8 24 17.5 20 11 12 21 15Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Accesorios y Detalles</h3>
+          <p>Instalación de accesorios, embellecedores y detailing para que tu vehículo luzca como nuevo.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 30 12 18h24l4 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="6" y="30" width="36" height="8" rx="2" stroke="currentColor" stroke-width="2"/><circle cx="14" cy="38" r="2.5" fill="currentColor"/><circle cx="34" cy="38" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <h3>Mantenimiento 4x4</h3>
+          <p>Service integral off-road: caja transfer, diferenciales y tren rodante para Jeep y RAM.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS / STATS -->
+  <section class="about" id="nosotros">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-eyebrow reveal-up">Taller Dart</p>
+        <h2 class="section-title reveal-up">Calidad de concesionaria,<br>trato de taller de barrio</h2>
+        <p class="reveal-up">
+          En Taller Dart hacemos mecánica integral para todo tipo de vehículos, y le ponemos
+          un plus a los Chrysler, Dodge, Jeep y RAM: conocemos a fondo su electrónica,
+          sus repuestos y sus exigencias particulares. Trabajamos con equipamiento profesional
+          y técnicos capacitados para devolverte tu auto o camioneta en las mismas condiciones
+          (o mejores) que el primer día.
+        </p>
+        <ul class="about-list reveal-up">
+          <li>Mecánica general y expertise en marcas americanas</li>
+          <li>Diagnóstico electrónico de precisión</li>
+          <li>Repuestos de calidad garantizada</li>
+          <li>Presupuesto claro antes de intervenir</li>
+        </ul>
+      </div>
+
+      <div class="about-process">
+        <div class="process-step reveal-up">
+          <span class="process-index">01</span>
+          <div>
+            <h4>Diagnóstico</h4>
+            <p>Escaneo computarizado para identificar la falla real antes de tocar una tuerca.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="process-index">02</span>
+          <div>
+            <h4>Presupuesto</h4>
+            <p>Cotización clara y detallada, sin sorpresas ni cargos ocultos.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="process-index">03</span>
+          <div>
+            <h4>Reparación</h4>
+            <p>Técnicos especializados trabajando con repuestos de calidad garantizada.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="process-index">04</span>
+          <div>
+            <h4>Entrega</h4>
+            <p>Tu vehículo listo, probado y con la garantía del trabajo realizado.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MERCADOLIBRE CTA -->
+  <section class="ml-cta">
+    <span class="ml-cta-stripe ml-cta-stripe-1"></span>
+    <span class="ml-cta-stripe ml-cta-stripe-2"></span>
+    <div class="container ml-cta-inner reveal-up">
+      <div class="ml-cta-icon">
+        <svg viewBox="0 0 48 48" fill="none"><path d="M10 16h28l-3 22a3 3 0 0 1-3 2.6H16a3 3 0 0 1-3-2.6L10 16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 16v-3a8 8 0 0 1 16 0v3" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <p class="section-eyebrow">Nuestra tienda</p>
+      <h2 class="section-title">Repuestos y accesorios<br>en MercadoLibre</h2>
+      <p class="ml-cta-desc">Publicamos piezas y accesorios en nuestra tienda oficial, listos para consultar y comprar online.</p>
+      <a href="https://listado.mercadolibre.com.ar/pagina/tallerdart/" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+        Ver tienda en MercadoLibre
+      </a>
+    </div>
+  </section>
+
+  <!-- UBICACION / CONTACTO -->
+  <section class="contact" id="ubicacion">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow reveal-up">Visitanos</p>
+        <h2 class="section-title reveal-up">Te esperamos<br>en el taller</h2>
+
+        <div class="contact-item reveal-up">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s7-7.58 7-13A7 7 0 1 0 5 9c0 5.42 7 13 7 13Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <div>
+            <h4>Dirección</h4>
+            <p>Alfredo Bufano 2733, CABA</p>
+          </div>
+        </div>
+
+        <div class="contact-item reveal-up" id="contacto">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2C9.16 21 3 14.84 3 7a2 2 0 0 1 1-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Hacenos tus consultas por WhatsApp</h4>
+            <p>📱 11 7367-7094</p>
+          </div>
+        </div>
+
+        <a href="https://wa.me/5491130832057?text=Hola%20Taller%20Dart%2C%20quisiera%20hacer%20una%20consulta" target="_blank" rel="noopener" class="btn btn-primary btn-lg reveal-up">
+          Escribinos ahora
+        </a>
+      </div>
+
+      <div class="contact-map reveal-up">
+        <iframe
+          src="https://maps.google.com/maps?q=Alfredo%20Bufano%202733%2C%20CABA&z=16&output=embed"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación Taller Dart">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <img src="assets/dart-logo-white.png" alt="Taller Dart" class="footer-logo">
+    <p class="footer-tagline">Especialistas en Chrysler · Dodge · Jeep · RAM</p>
+    <p class="footer-address">Alfredo Bufano 2733, CABA · 📱 11 7367-7094</p>
+    <p class="footer-copy">© <span id="year"></span> Taller Dart. Todos los derechos reservados.</p>
+    <p class="footer-credit">Sitio creado por <a href="https://banderlabs.com/" target="_blank" rel="noopener">BanderLabs</a></p>
+  </div>
+</footer>
+
+<a href="https://wa.me/5491130832057?text=Hola%20Taller%20Dart%2C%20quisiera%20hacer%20una%20consulta"
+   target="_blank" rel="noopener" class="whatsapp-float" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.523.784 4.86 2.121 6.785L4.6 27.3c-.14.463.284.887.747.75l5.66-1.523A11.94 11.94 0 0 0 16.001 27C22.63 27 28 21.628 28 15S22.63 3 16.001 3Zm6.42 16.874c-.279.784-1.61 1.494-2.224 1.582-.588.088-1.322.126-2.133-.134-.492-.157-1.126-.365-1.942-.716-3.42-1.478-5.653-4.913-5.826-5.14-.172-.227-1.396-1.858-1.396-3.545 0-1.686.886-2.516 1.2-2.86.312-.344.684-.43.912-.43.228 0 .456.002.655.012.21.01.492-.08.77.588.278.669.945 2.307 1.028 2.474.083.167.14.362.028.59-.113.227-.169.362-.334.556-.166.194-.35.434-.5.583-.166.166-.34.346-.146.68.194.334.86 1.42 1.848 2.3 1.27 1.132 2.34 1.483 2.674 1.65.334.166.529.14.723-.083.194-.222.833-.972 1.056-1.306.222-.334.445-.278.75-.166.306.111 1.944.917 2.278 1.083.334.167.556.25.639.39.083.14.083.806-.196 1.59Z"/></svg>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>

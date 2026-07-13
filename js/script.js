@@ -130,19 +130,21 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const initParticles = () => {
-    const count = Math.min(90, Math.floor((width * height) / 32000));
+    const count = Math.min(46, Math.floor((width * height) / 58000));
     particles = Array.from({ length: count }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      r: Math.random() * 1.6 + 0.4,
-      speed: Math.random() * 0.35 + 0.08,
-      drift: (Math.random() - 0.5) * 0.25,
-      alpha: Math.random() * 0.35 + 0.08,
-      red: Math.random() < 0.22
+      r: Math.random() * 2.2 + 1.4,
+      speed: Math.random() * 0.28 + 0.05,
+      drift: (Math.random() - 0.5) * 0.18,
+      baseAlpha: Math.random() * 0.3 + 0.18,
+      phase: Math.random() * Math.PI * 2,
+      twinkleSpeed: Math.random() * 0.0012 + 0.0006,
+      red: Math.random() < 0.6
     }));
   };
 
-  const tick = () => {
+  const tick = (time) => {
     ctx.clearRect(0, 0, width, height);
     const scrollY = window.scrollY;
     const viewTop = scrollY;
@@ -157,12 +159,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (p.y < viewTop - 50 || p.y > viewBottom + 50) return;
 
+      const twinkle = 0.55 + 0.45 * Math.sin(time * p.twinkleSpeed + p.phase);
+      const alpha = p.baseAlpha * twinkle;
+      const color = p.red ? '226,35,26' : '247,246,244';
+
+      ctx.save();
+      ctx.shadowColor = `rgba(${color}, ${Math.min(alpha * 1.4, 0.9)})`;
+      ctx.shadowBlur = p.r * 4.5;
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = p.red
-        ? `rgba(226,35,26,${p.alpha})`
-        : `rgba(247,246,244,${p.alpha})`;
+      ctx.fillStyle = `rgba(${color}, ${alpha})`;
       ctx.fill();
+      ctx.restore();
     });
 
     requestAnimationFrame(tick);
